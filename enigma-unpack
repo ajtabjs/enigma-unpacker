@@ -1,0 +1,8 @@
+#!/bin/sh
+# Launcher for the Enigma unpacker. Works from any directory.
+set -eu
+HERE=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+PYTHON=${PYTHON:-python3}
+PYTHONPATH="$HERE${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH
+exec "$PYTHON" -m enigma_unpack "$@"
