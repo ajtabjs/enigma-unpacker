@@ -9,8 +9,9 @@ can work from a clean image instead of the packed executable.
 | File | Size | SHA-256 |
 | --- | ---: | --- |
 | `game.static.exe` | 24,797,184 | `92805536699ad2e689001accbb384a2147c9146060d87f15704a4717b7822157` |
-| `game.imports.txt` | 9.8 KiB | see `sha256sum` |
-| `game.static.json` | 2.4 KiB | see `sha256sum` |
+| `game.static.imports.txt` | 9.8 KiB | `5499972bde6898274bff0db6278a62d3a556d751a88d691554ddf2377a4b0e27` |
+| `game.static.json` | 2.3 KiB | `f1527784ce5e88d535022d043241d37ae526f7ec7c8d64b016b88b47ec7395a3` |
+| `game.dump.json` | 9.3 KiB | `0a8973477d639876a84bb3cd0cb552280777ffb80e3c73d390e1ffaf6f087e05` |
 | `BASS2.dll` | 262,656 | `8afde2d0c628b7c73a1fe5e496edb8764df1be167863e87527bba08af5148aee` |
 | `gdi42.dll` | 2,493,952 | `94bd6b9e950cb985009ad67d885d50de5118c354aad46f2ee8e8436737da65ed` |
 
@@ -20,8 +21,9 @@ import lookup table, so the 276 imports are named again:
 
 - 10 DLLs: KERNEL32, USER32, WININET, WINMM, WSOCK32, BASS2, ADVAPI32, SHELL32,
   ole32, OLEAUT32.
-- `game.imports.txt` lists `IAT VA  DLL!Function` for every slot.
+- `game.static.imports.txt` lists `IAT VA  DLL!Function` for every slot.
 - `game.static.json` is the import-rebuild report.
+- `game.dump.json` is the candidate/reconstruction report from the live dump.
 
 ## Image facts
 
